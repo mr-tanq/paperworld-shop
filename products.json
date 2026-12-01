@@ -21,6 +21,16 @@
       "status": "soon",
       "preview": "./assets/previews/teacher-planner-2026-27-gradebook.svg",
       "file_key": "teacher-planner-2026-27-gradebook.pdf"
+    },
+    {
+      "slug": "freelancer-income-expense-planner-2027",
+      "title": "Freelancer Income and Expense Planner 2027",
+      "summary": "Printable A4 PDF planner for freelancers to record monthly income and expenses by category through 2027. Record-keeping only, no tax advice.",
+      "description": "A printable A4 PDF planner for freelancers and small business owners who want a simple way to record money in and out during 2027. Track up to 5 income sources (client work, product sales, retainers, other) and 12 expense categories (software, equipment, marketing, travel, and more) across 12 monthly pages. Fill it in by hand with any printer. It is for record-keeping only and does not contain tax, legal or financial advice. This is a printable PDF, not a spreadsheet: no formulas, no Google Sheets link and no physical item is shipped.\n\nMade by Digital Business Studio with the help of AI tools; every product is approved by the shop owner before release.\n\nMade by Digital Business Studio with the help of AI tools; every product is approved by the shop owner before release.",
+      "price_eur": 6,
+      "status": "soon",
+      "preview": "./assets/previews/freelancer-income-expense-planner-2027.svg",
+      "file_key": "freelancer-income-expense-planner-2027.pdf"
     }
   ]
 }
